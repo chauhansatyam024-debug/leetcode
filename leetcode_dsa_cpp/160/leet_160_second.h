@@ -4,7 +4,7 @@
 
 #ifndef LEETCODE_DSA_CPP_LEET_160_SECOND_H
 #define LEETCODE_DSA_CPP_LEET_160_SECOND_H
-
+// O(1) space
 #endif //LEETCODE_DSA_CPP_LEET_160_SECOND_H
 /**
  * Definition for singly-linked list.
