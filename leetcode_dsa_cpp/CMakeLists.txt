@@ -173,4 +173,5 @@ add_executable(leetcode_dsa_cpp
         2243/leet_2243_first.h
         160/leet_160_first.h
         160/leet_160_second.h
+        142/leet_142_first.h
 )
