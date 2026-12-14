@@ -1,5 +1,5 @@
 class Solution {
-public:
+public: // code is nlogn and space is 1 , my code is space friendly
     int maxFreqSum(string s) {
         int vow = 0;
         int con = 0;

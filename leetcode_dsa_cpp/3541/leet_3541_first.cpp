@@ -1,5 +1,5 @@
 class Solution {
-public:
+public: // ignore this code and chk second code
     int maxFreqSum(string s) {
         int vow = 0;
         int con = 0;
