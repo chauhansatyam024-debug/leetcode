@@ -18,16 +18,17 @@ class Solution {
         ArrayList<Integer> arr = new ArrayList<>();
         long min1 = Long.MAX_VALUE;
         long min2 = Long.MAX_VALUE;
+        mins(root,arr);
         for(int i = 0; i<arr.size(); i++){
-            if(arr[i] < min1){
-                min1 = arr[i];
+            if(arr.get(i) < min1){
+                min1 = arr.get(i);
             }
-            else if(arr[i] > min1 && arr[i] < min2){
-                min2 = arr[i];
+            else if(arr.get(i) > min1 && arr.get(i) < min2){
+                min2 = arr.get(i);
             }
         }
 
-        return min2 == Long.MAX_VALUE ? -1 : min2;
+        return min2 == Long.MAX_VALUE ? -1 : (int)min2;
     }
     void mins(TreeNode root,ArrayList<Integer> arr){
         if(root == null){
